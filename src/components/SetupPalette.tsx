@@ -119,7 +119,7 @@ export const SetupPalette: React.FC<SetupPaletteProps> = ({
           // ignore
         }
       }}
-      className="bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-3.5 sm:p-5 flex flex-col items-center gap-3.5 sm:gap-5 shadow-2xl backdrop-blur-sm shrink-0 select-none max-w-full"
+      className="bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-3.5 sm:p-5 flex flex-col items-center gap-3.5 sm:gap-5 shadow-2xl backdrop-blur-sm shrink-0 max-w-full"
     >
       {/* 4 Vehicles in their actual dimensions */}
       <div className="flex flex-col items-center gap-3 sm:gap-4">

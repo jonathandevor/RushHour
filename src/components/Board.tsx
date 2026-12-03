@@ -141,7 +141,7 @@ export const Board: React.FC<BoardProps> = ({
 
   return (
     <div
-      className="relative flex items-center justify-center p-1 sm:p-3 select-none max-w-full"
+      className="relative flex items-center justify-center p-1 sm:p-3 max-w-full"
       style={{ marginRight: marginForExit }}
     >
       {/* Outer Board Frame */}

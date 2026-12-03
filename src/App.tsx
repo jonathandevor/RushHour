@@ -83,7 +83,7 @@ export default function App() {
       const availableForBoard = windowWidth - (2 * sidePanelWidth) - gapsAndMargins;
       // Also respect viewport height so board fits comfortably vertically without scroll
       const windowHeight = typeof window !== 'undefined' ? window.innerHeight : 800;
-      const availableHeightForBoard = windowHeight - 160;
+      const availableHeightForBoard = windowHeight - 190;
       const maxByDimension = Math.min(
         Math.floor(availableForBoard / 6),
         Math.floor(availableHeightForBoard / 6)
@@ -700,7 +700,7 @@ export default function App() {
                   {vehicles.length > 0 && (
                     <aside
                       aria-label="Board Solver Status"
-                      className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-5 flex flex-col gap-4 shadow-2xl backdrop-blur-sm select-none"
+                      className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-5 flex flex-col gap-4 shadow-2xl backdrop-blur-sm"
                     >
                       <span className="text-xs font-semibold uppercase tracking-wider text-slate-400 text-center">
                         Board Status
@@ -735,7 +735,7 @@ export default function App() {
 
                   <aside
                     aria-label="Board Storage Controls"
-                    className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-5 flex flex-col gap-3 shadow-2xl backdrop-blur-sm select-none"
+                    className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-5 flex flex-col gap-3 shadow-2xl backdrop-blur-sm"
                   >
                     <div className="flex flex-col gap-2">
                       <button
@@ -780,7 +780,7 @@ export default function App() {
                 <div className="w-64 xl:w-72 2xl:w-80 shrink-0">
                   <aside
                     aria-label="Game Controls"
-                    className="w-full bg-slate-900/90 border border-slate-800 rounded-3xl p-5 flex flex-col gap-4 shadow-2xl backdrop-blur-sm select-none"
+                    className="w-full bg-slate-900/90 border border-slate-800 rounded-3xl p-5 flex flex-col gap-4 shadow-2xl backdrop-blur-sm"
                   >
                     {/* Moves & Telemetry */}
                     <div className="flex flex-col gap-3">
@@ -936,7 +936,7 @@ export default function App() {
               <div className="w-full max-w-xs sm:max-w-sm">
                 <aside
                   aria-label="Game Controls"
-                  className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-4 sm:p-5 flex flex-col gap-3 sm:gap-4 shadow-2xl backdrop-blur-sm select-none"
+                  className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-4 sm:p-5 flex flex-col gap-3 sm:gap-4 shadow-2xl backdrop-blur-sm"
                 >
                   {/* Moves & Telemetry */}
                   <div className="flex flex-col gap-2.5 sm:gap-3">
@@ -1065,7 +1065,7 @@ export default function App() {
                   {vehicles.length > 0 && (
                     <aside
                       aria-label="Board Solver Status"
-                      className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-4 sm:p-5 flex flex-col gap-3 sm:gap-4 shadow-2xl backdrop-blur-sm select-none"
+                      className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-4 sm:p-5 flex flex-col gap-3 sm:gap-4 shadow-2xl backdrop-blur-sm"
                     >
                       <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 text-center">
                         Board Status
@@ -1100,7 +1100,7 @@ export default function App() {
 
                   <aside
                     aria-label="Board Storage Controls"
-                    className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-4 sm:p-5 flex flex-col gap-2.5 sm:gap-3 shadow-2xl backdrop-blur-sm select-none"
+                    className="w-full bg-slate-900/90 border border-slate-800 rounded-2xl sm:rounded-3xl p-4 sm:p-5 flex flex-col gap-2.5 sm:gap-3 shadow-2xl backdrop-blur-sm"
                   >
                     <div className="flex flex-col gap-2">
                       <button
